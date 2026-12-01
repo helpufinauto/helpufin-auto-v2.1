@@ -246,6 +246,9 @@ sort: "latest"
 
 export function buildVehicleQuery(query, filters){
 
+  /* Only return available (active) inventory listings */
+  query = query.eq("status", "active");
+
   /* ========================== */
   /* TEXT SEARCH */
   /* ========================== */

@@ -4593,7 +4593,6 @@ engine_capacity_cc:
     turbocharged: Boolean(document.getElementById("hufaSpec_turbocharged")?.checked),
     fuel_consumption_l100: hufaCatalogExtraNumber("fuel_consumption_l100"),
     co2_emissions_gkm: hufaCatalogExtraNumber("co2_emissions_gkm"),
-    electric_range_km: hufaCatalogExtraNumber("electric_range_km"),
     fast_charge: Boolean(document.getElementById("hufaSpec_fast_charging")?.checked),
 
     battery_capacity_kwh:
